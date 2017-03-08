@@ -10,5 +10,7 @@ Some general remarks and guidelines, though, follow:
 * Instance variables at the top of a class, followed by an optional constructor, followed by instance methods, followed by static functions.
 * Don't comment individual lines, but comment (a) methods, (b) classes, and (c) hard-to-understand code blocks/algorithms.
 * Do not nest needlessly, and do not make functions too long (more than 20-40 lines). Refactor often, but think about whether it makes sense.
+* That should go without saying, but always add the modifiers private/protected/public. Prefer private when possible.
+* Prefer `foreach` over `for` when possible. Less mistakes, fun to write and read, and most importantly more idiomatic.
 * At least one empty line between functions.
 * Indendation is either a tab or exactly 4 spaces. We can reformat with out favourite IDE anyways. When you use tabs, set the tab width to 4 spaces.
