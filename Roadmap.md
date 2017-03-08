@@ -8,4 +8,8 @@ See also our [issues page](https://github.com/blutorange/baryllium/issues). Here
 * 0.1 User registration, public messages
 
 Additional ideas and concepts, not yet planned:
-Private messaging, BA schedule viewer, facebook message viewer (?), 
+
+* Private messaging
+* BA schedule viewer
+* Facebook message viewer (?)
+* Restrictions based on the user group, anonymous users
