@@ -52,6 +52,6 @@ Update the database schema, creating all tables and columns as necessary.
 
 ## LESS
 
-We use the CSS preprocessor LESS for our stylesheets. Follow the [instructions from their page](http://lesscss.org/#using-less) to install LESS. Then open NetBeans and navigate to Tools->Options->HTML/JS->CSS Preprocessors and select the path to the less compiler.
+We use the CSS preprocessor LESS for our stylesheets. Follow the [instructions from their page](http://lesscss.org/#using-less) to install LESS. Then open NetBeans and navigate to `Tools->Options->HTML/JS->CSS Preprocessors` and select the path to the LESS compiler.
 
 # Configuring the database
