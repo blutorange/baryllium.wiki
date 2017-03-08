@@ -61,8 +61,16 @@ The configuration file is located under `baryllium/config/phinx.yml`. These sett
 Options:
 * adapter: The database system or type.
 * host: Where the database is hosted.
-* name: Name of the database to be used. Should be created exclusively for this project, the application may drop all tables during initialization.
+* name: Name of the database to be used. Should be created exclusively for this project, the application may drop all tables during initialisation.
 * user: User for accessing the database.
 * pass: Password for the user.
 * port: Port on which the database server runs.
 * charset: Default charset. Should be `utf8`.
+
+# Installing on the web server
+
+Should be mostly rather straightforward, just copy the entire `baryllium` folder. Paths should be relative, so you can put it in some sub directory. 
+
+For now, you need to run doctrine2 update manually to prepare the database, see above.
+
+Also, you should configure your web server so that the `baryllium/php/private` folder is not accessibly publically.
