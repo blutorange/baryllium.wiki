@@ -55,3 +55,14 @@ Update the database schema, creating all tables and columns as necessary.
 We use the CSS preprocessor LESS for our stylesheets. Follow the [instructions from their page](http://lesscss.org/#using-less) to install LESS. Then open NetBeans and navigate to `Tools->Options->HTML/JS->CSS Preprocessors` and select the path to the LESS compiler.
 
 # Configuring the database
+
+The configuration file is located under `baryllium/config/phinx.yml`. These settings should be self-explanatory, so here is just a short description. You can set up three different database configurations, currently the one marked as `default_database` is used.
+
+Options:
+* adapter: The database system or type.
+* host: Where the database is hosted.
+* name: Name of the database to be used. Should be created exclusively for this project, the application may drop all tables during initialization.
+* user: User for accessing the database.
+* pass: Password for the user.
+* port: Port on which the database server runs.
+* charset: Default charset. Should be `utf8`.
