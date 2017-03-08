@@ -14,3 +14,4 @@ Additional ideas and concepts, not yet planned:
 * BA schedule viewer
 * Facebook message viewer (?)
 * Restrictions based on the user group, anonymous users
+* Entity encryption
