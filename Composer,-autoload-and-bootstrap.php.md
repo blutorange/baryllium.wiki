@@ -1,6 +1,6 @@
 # Adding dependencies
 
-You can browser packages [on packagist](https://packagist.org/).
+You can browse and search for packages [on packagist](https://packagist.org/).
 
 Use composer for adding dependencies. Open `baryllium/composer.json` and add the name of the dependency and the desired version in the `require` or `require-dev` section. The dev section is for dependencies such as `phpUnit` needed only for testing or development.
 
