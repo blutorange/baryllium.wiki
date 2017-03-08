@@ -1,10 +1,11 @@
-Welcome to the baryllium wiki!
+Welcome to the baryllium wiki! This is the precious gem stone a mooses are attracted to.
 
-# Roadmap
+Go moosing! Moose away!
 
-* 0.1 User registration, public messages
+* M... Media informatics
+* O... Open
+* O... Operating
+* S... Study
+* E... Enviroment
 
-Additional ideas and concepts, not yet planned:
-Private messaging, BA schedule viewer, facebook message viewer (?), 
-
-# Install and usage
+Please see the side bar on the right for more details.
