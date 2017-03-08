@@ -4,7 +4,7 @@ So first of all, download and install [NetBeans](https://netbeans.org/).
 
 # PHP
 
-We use PHP 5 for this project, as PHP 7 is not yet that well supported (?).
+We use PHP 7.0 for this project for now. When a PHP5 version is needed, there is a [PHP 7 to 5 transpiler](https://github.com/spatie/7to5) we can use (create a new branch), or convert it ourself. We use mostly the type hinting features, but these are too awesome too miss.
 
 # Setting up NetBeans
 
