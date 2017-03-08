@@ -8,8 +8,50 @@ We use PHP 5 for this project, as PHP 7 is not yet that well supported (?).
 
 # Setting up NetBeans
 
+## Composer
+
 This project uses [Composer](https://getcomposer.org) as a dependency management system. You can download it from [their page](https://getcomposer.org/download/). For Windows, there is an installer you can use. For UNIX, you can find a php-composer package in the repositories. Otherwise, follow the [install instruction](https://getcomposer.org/download/) on the download page to install composer to a directory of your choice.
 
 Once you have installed composer, open NetBeans and navigate to tools->options->php->Frameworks&Tools->Composer and select the composer or composer.phar file you installed.
 
-# Install and usage
+Now you can do a right click on the project and run composer from there. Do a Composer->Update(dev), wait until it is finished, followed by a Composer->Install(dev) to download all the required libraries.
+
+Composer places downloaded dependencies in the directory /vendor. Later, we are going to need some of these files.
+
+## Doctrine2 ORM
+
+Doctrine2 is used as an ORM framework (object relation mapping). It takes care of writing our entities (users, user groups etc.) to the database and retrieving objects from the database.
+
+NetBeans provides integrated support for Doctrine. Doctrine gets downloaded as a composer dependency. Open NetBeans and navigate to Tools->Options->PHP->Frameworks&Tools->Doctrine2. Here you must select the path to the Doctrine executable (a php script). When downloaded with composer, you can find it in the directory /baryllium/vendor/doctrine/orm/bin/doctrine. Under UNIX, the executable flag (`chmod +x`) should be set already, On Windows machines, you will want to select the `/baryllium/vendor/doctrine/orm/bin/doctrine.bat` file instead.
+
+The database connection settings must be configured first, see below.
+
+Now you can access the development tools for creating, updating and dropping the database. Right click on the project and select Doctrine2->Run Command. Here you can select several database manipulation commands. See NetBeans console log output for possible errors.
+
+Alternatively, these commands can also be run from the command line via php. The two most important ones are
+
+Drop all database tables from the configured database.
+
+(UNIX)
+
+> vendor/bin/doctrine orm:schema-tool:drop --force --dump-sql
+
+(WINDOWS)
+
+> vendor/bin/doctrine.bat orm:schema-tool:drop --force --dump-sql
+
+Update the database schema, creating all tables and columns as necessary.
+
+(UNIX)
+
+> vendor/bin/doctrine orm:schema-tool:update --force --dump-sql
+
+(WINDOWS)
+
+> vendor/bin/doctrine.bat orm:schema-tool:update --force --dump-sql
+
+## LESS
+
+We use the CSS preprocessor LESS for our stylesheets. Follow the [instructions from their page](http://lesscss.org/#using-less) to install LESS. Then open NetBeans and navigate to Tools->Options->HTML/JS->CSS Preprocessors and select the path to the less compiler.
+
+# Configuring the database
