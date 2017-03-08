@@ -10,6 +10,7 @@ See also our [issues page](https://github.com/blutorange/baryllium/issues). Here
 Additional ideas and concepts, not yet planned:
 
 * Private messaging
+* Uploading resources by registered users (see copyrights)
 * BA schedule viewer
 * Facebook message viewer (?)
 * Restrictions based on the user group, anonymous users
