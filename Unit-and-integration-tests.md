@@ -10,4 +10,10 @@ There are some limits are some classes need a HTTP context enviroment.
 
 These tests use Selenium, a web browser automation tool. Basically, the test starts a server, opens a web browser, navigates to the page and tests it. Hence integration test, as all classes and files are working together for the final web service.
 
+Uses [facebook/webdriver](https://packagist.org/packages/facebook/webdriver), see there for how to get started. You need to download the [selenium-server-standalone-x.x.x.jar](http://selenium-release.storage.googleapis.com/index.html) and run it first before you start the tests with
+
+> java -jar selenium-server-standalone-x.x.x.jar
+
+Also, you need to open the file `baryllium/test/src/integration/AbstractSeleniumTest.php` and edit the `$BASE_URL` and `$SELENIUM_HOST` to match your setup.
+
 You also need to install `php-curl` and `php-zip` for these tests to succeed.
