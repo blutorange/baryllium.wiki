@@ -6,6 +6,6 @@ Go moosing! Moose away!
 * O... Open
 * O... Operating
 * S... Study
-* E... Enviroment
+* E... Environment
 
 Please see the side bar on the right for more details.
