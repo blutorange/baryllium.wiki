@@ -10,7 +10,7 @@ We use PHP 7.0 for this project for now. When a PHP5 version is needed, there is
 
 This project uses [phpDox](http://phpdox.de/) for generating documentation from the source files. I also tried ApiGen, but it does not seem to support PHP7 return type hints.
 
-There is a phpdox.xml file in the `baryllium` directory, so just download phpDox, go to that directory and run `phpdox`.
+There is a phpdox.xml file in the `baryllium` directory, so just download phpDox, go to that directory and run `phpdox`. Or use the `baryllium/docs.sh` script, but make sure you are in the `baryllium` base directory.
 
 The docs are also uploaded to this repository, see `baryllium/docs`. Or you [can just view them online](http://htmlpreview.github.io/?https://github.com/blutorange/baryllium/blob/master/docs/html/index.xhtml).
 
