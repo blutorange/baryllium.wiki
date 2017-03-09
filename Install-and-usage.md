@@ -6,6 +6,14 @@ So first of all, download and install [NetBeans](https://netbeans.org/).
 
 We use PHP 7.0 for this project for now. When a PHP5 version is needed, there is a [PHP 7 to 5 transpiler](https://github.com/spatie/7to5) we can use (create a new branch), or convert it ourself. We use mostly the type hinting features, but these are too awesome too miss.
 
+# PHP docs
+
+This project uses [phpDox](http://phpdox.de/) for generating documentation from the source files. I also tried ApiGen, but it does not seem to support PHP7 return type hints.
+
+There is a phpdox.xml file in the `baryllium` directory, so just download phpDox, go to that directory and run `phpdox`.
+
+The docs are also uploaded to this repository, see `baryllium/docs`.
+
 # Setting up NetBeans
 
 ## Composer
