@@ -12,7 +12,7 @@ This project uses [phpDox](http://phpdox.de/) for generating documentation from 
 
 There is a phpdox.xml file in the `baryllium` directory, so just download phpDox, go to that directory and run `phpdox`.
 
-The docs are also uploaded to this repository, see `baryllium/docs`.
+The docs are also uploaded to this repository, see `baryllium/docs`. Or you [can just view them online](http://htmlpreview.github.io/?https://github.com/blutorange/baryllium/blob/master/docs/html/index.xhtml).
 
 # Setting up NetBeans
 
