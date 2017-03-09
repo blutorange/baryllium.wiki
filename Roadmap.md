@@ -11,29 +11,29 @@ See also our [issues page](https://github.com/blutorange/baryllium/issues). Here
 # Brain-typhooned tentative ideas
 
 * Home page
-** Menu (dining hall) -> see https://openmensa.org/#6/51.128/10.426
-** BA schedule (list of courses)
-** Latest (hottest) posts
-** Topic / tags overview
+  * Menu (dining hall) -> see https://openmensa.org/#6/51.128/10.426
+  * BA schedule (list of courses)
+  * Latest (hottest) posts
+  * Topic / tags overview
 * User profile
-** My general settings, my logo, my contact info
-** My grades and exam results
-** My Messages, possibly also private messages
-** My Schedule, My TODO list and reminder settings
-** My recordings 
+  * My general settings, my logo, my contact info
+  * My grades and exam results
+  * My Messages, possibly also private messages
+  * My Schedule, My TODO list and reminder settings
+  * My recordings 
 * User groups
-** Each user may belong to none (anonymous), one, or many user groups
-** User groups control permissions (access to boards etc.)
+  * Each user may belong to none (anonymous), one, or many user groups
+  * User groups control permissions (access to boards etc.)
 * Forum with threads
-** Grouped by study group -> term -> module (course)
-** Attaching or linking files via tags, see below
+  * Grouped by study group -> term -> module (course)
+  * Attaching or linking files via tags, see below
 * Tags, eg. `applied mathematics` or `network architecture`
-** Threads can be tagged
-** Files can be tagged
-** Now we can show a list of relevant files for each thread
+  * Threads can be tagged
+  * Files can be tagged
+  * Now we can show a list of relevant files for each thread
 * __Resolve possible copyright issues__, uploaded files must not be accessible by the general public
 * Facebook message viewer (?)
 * Download area, for managing documents, viewing documents, uploading.
-** Possibly with support for dropbox
-** Tags for each file, more meta data such as name, topic, course etc.
+  * Possibly with support for dropbox
+  * Tags for each file, more meta data such as name, topic, course etc.
 * Entity encryption
