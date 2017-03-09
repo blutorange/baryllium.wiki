@@ -4,6 +4,7 @@ Mainly NetBeans default. You can format code in NetBeans by highlighting the cod
 
 Some general remarks and guidelines, though, follow:
 
+* Language: Just use English for Mary's sake. This is the de-facto standard and makes this project more accessible for everybody. As an exeption, phpDocs may be written in German when you feel very uncomfortable with English and unable to express more complicated facts. Somebody else should translate them, though.
 * Naming conventions: Instance variables, local variables and function names `lowerCamelCase`, class/type names and namespaces `UpperCamelCase`, and static class variables `ALL_CAPS`.
 * No hard column limit (number of characters in a line), but try and be sensible and aim for about at most 80 chars/line.
 * Aim for one action per statement, use some intermediate variables and don't build a monster statement. Chaining with builders or other classes is ok, but use multiple lines.
