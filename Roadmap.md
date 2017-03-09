@@ -10,6 +10,10 @@ See also our [issues page](https://github.com/blutorange/baryllium/issues). Here
 
 # Brain-typhooned tentative ideas
 
+* Legal stuff
+  * __Resolve possible copyright issues__, uploaded files must not be accessible by the general public
+  * Terms and conditions (AGB)
+  * Privacy policy
 * Home page
   * Menu (dining hall) -> see https://openmensa.org/#6/51.128/10.426
   * BA schedule (list of courses)
@@ -31,9 +35,10 @@ See also our [issues page](https://github.com/blutorange/baryllium/issues). Here
   * Threads can be tagged
   * Files can be tagged
   * Now we can show a list of relevant files for each thread
-* __Resolve possible copyright issues__, uploaded files must not be accessible by the general public
 * Facebook message viewer (?)
 * Download area, for managing documents, viewing documents, uploading.
   * Possibly with support for dropbox
   * Tags for each file, more meta data such as name, topic, course etc.
+* Search
+* Newsletter
 * Entity encryption
