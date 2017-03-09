@@ -16,4 +16,6 @@ Uses [facebook/webdriver](https://packagist.org/packages/facebook/webdriver), se
 
 Also, you need to open the file `baryllium/test/src/integration/AbstractSeleniumTest.php` and edit the `$BASE_URL` and `$SELENIUM_HOST` to match your setup.
 
+Make sure you the server can find the web driver for Chrome. Either set the `webdriver.chrome.driver` system property, or place `chromedriver` in the same directory you are at when you start the server.
+
 You also need to install `php-curl` and `php-zip` for these tests to work.
