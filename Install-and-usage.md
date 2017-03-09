@@ -64,6 +64,8 @@ We use the CSS preprocessor LESS for our stylesheets. Follow the [instructions f
 
 # Configuring the database
 
+First of all, make sure the appropriate driver for the database is installed on your system.
+
 The configuration file is located under `baryllium/config/phinx.yml`. These settings should be self-explanatory, so here is just a short description. You can set up three different database configurations, currently the one marked as `default_database` is used.
 
 Options:
