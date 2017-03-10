@@ -1,0 +1,32 @@
+The backend uses php. Client side wise we make use HTML/JS/CSS (duh!), but with several frameworks and libraries shortly described below.
+
+# Bootstrap
+
+[bootstrap](http://getbootstrap.com/) is the most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web. Used for the layout and design.
+
+# Parsley
+
+[Parsley](http://parsleyjs.org/), the ultimate JavaScript form validation library takes care of our form validation needs. There are no complex forms requiring complex logic and custom solutions. It is also not too hard to integrate with bootstrap, some default classes need to be changed.
+
+If you want to create a form with parsley, you will need to add some attributes. This is a simple registration form, start from here:
+
+> <form novalidate method="post" data-bootstrap-parsley action="<?= $this->e($action) ?>">
+>     <?php $this->insert('partials/messages', ['messages' => $errors ?? null]) ?>
+>     <?php $this->insert('partials/form/input', ['label' => 'User name',
+>         'name' => 'username', 'required' => true,
+>         'remote' => '../servlet/CheckUsername.php?username={value}',
+>         'remoteMessage' => "User name already taken.",
+>         'placeholder' => 'Any name you like, may include special characters.']) ?>
+> 
+>     <?php $this->insert('partials/form/input', ['label' => 'Password',
+>         'name' => 'password', 'required' => true, 'mask' => true,
+>         'minlength' => 5, 'placeholder' => 'At least 5 characters.']) ?>
+>     <div class="">
+>         <input id="password" class="btn btn-primary" name="submit" type="submit" />
+>     </div>    
+> </form>
+
+The form needs the attributes `novalidate` and `data-bootstrap-parsley`. Integration with bootstrap requires setting several options, form validation is therefore setup via JavaScript in the `master.php`. Do not add Parsley's `data-parsley-validate` attribute.
+
+The form elements use predefined templates so that they all look and feel the same. You also don't have to worry about setting classes this way.
+
