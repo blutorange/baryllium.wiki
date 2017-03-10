@@ -19,3 +19,11 @@ Additional, there are some pre-defined elements (snippets) in `partials/` that c
 
 * partials/messages.php Element that renders the array of messages given via bootstraps `alert alert-success alert-info alert-warning alert-danger`.
 * partials/input.php A simple input field using parsley for validation.
+
+# Model
+
+# Controller
+
+# DAO
+
+# Servlets
