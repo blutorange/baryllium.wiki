@@ -10,21 +10,23 @@ The backend uses php. Client side wise we make use HTML/JS/CSS (duh!), but with 
 
 If you want to create a form with parsley, you will need to add some attributes. This is a simple registration form, start from here:
 
-> <form novalidate method="post" data-bootstrap-parsley action="<?= $this->e($action) ?>">
->     <?php $this->insert('partials/messages', ['messages' => $errors ?? null]) ?>
->     <?php $this->insert('partials/form/input', ['label' => 'User name',
->         'name' => 'username', 'required' => true,
->         'remote' => '../servlet/CheckUsername.php?username={value}',
->         'remoteMessage' => "User name already taken.",
->         'placeholder' => 'Any name you like, may include special characters.']) ?>
-> 
->     <?php $this->insert('partials/form/input', ['label' => 'Password',
->         'name' => 'password', 'required' => true, 'mask' => true,
->         'minlength' => 5, 'placeholder' => 'At least 5 characters.']) ?>
->     <div class="">
->         <input id="password" class="btn btn-primary" name="submit" type="submit" />
->     </div>    
-> </form>
+```php
+<form novalidate method="post" data-bootstrap-parsley action="<?= $this->e($action) ?>">
+    <?php $this->insert('partials/messages', ['messages' => $errors ?? null]) ?>
+    <?php $this->insert('partials/form/input', ['label' => 'User name',
+        'name' => 'username', 'required' => true,
+        'remote' => '../servlet/CheckUsername.php?username={value}',
+        'remoteMessage' => "User name already taken.",
+        'placeholder' => 'Any name you like, may include special characters.']) ?>
+
+    <?php $this->insert('partials/form/input', ['label' => 'Password',
+        'name' => 'password', 'required' => true, 'mask' => true,
+        'minlength' => 5, 'placeholder' => 'At least 5 characters.']) ?>
+    <div class="">
+        <input id="password" class="btn btn-primary" name="submit" type="submit" />
+    </div>    
+</form>
+```
 
 The form needs the attributes `novalidate` and `data-bootstrap-parsley`. Integration with bootstrap requires setting several options, form validation is therefore setup via JavaScript in the `master.php`. Do not add Parsley's `data-parsley-validate` attribute.
 
