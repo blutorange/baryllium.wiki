@@ -38,3 +38,7 @@ The form needs the attributes `novalidate` and `data-bootstrap-parsley`. Integra
 
 The form elements use predefined templates so that they all look and feel the same. You also don't have to worry about setting classes this way.
 
+# jQuery
+
+[jQuery](http://api.jquery.com/) is useful for custom JavaScript, DOM manipulations, ajax requests, and also makes some utility functions available.
+
