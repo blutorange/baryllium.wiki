@@ -11,20 +11,26 @@ The backend uses php. Client side wise we make use HTML/JS/CSS (duh!), but with 
 If you want to create a form with parsley, you will need to add some attributes. This is a simple registration form, start from here:
 
 ```php
+<!-- A form validated by parsley. -->
 <form novalidate method="post" data-bootstrap-parsley action="<?= $this->e($action) ?>">
-    <?php $this->insert('partials/messages', ['messages' => $errors ?? null]) ?>
+
+    <!-- A field for the username with AJAX validation whether it is taken already. -->
     <?php $this->insert('partials/form/input', ['label' => 'User name',
         'name' => 'username', 'required' => true,
         'remote' => '../servlet/CheckUsername.php?username={value}',
         'remoteMessage' => "User name already taken.",
         'placeholder' => 'Any name you like, may include special characters.']) ?>
 
+    <!-- A masked password field. -->
     <?php $this->insert('partials/form/input', ['label' => 'Password',
         'name' => 'password', 'required' => true, 'mask' => true,
         'minlength' => 5, 'placeholder' => 'At least 5 characters.']) ?>
+
+    <!-- A simple submit button -->
     <div class="">
         <input id="password" class="btn btn-primary" name="submit" type="submit" />
     </div>    
+
 </form>
 ```
 
