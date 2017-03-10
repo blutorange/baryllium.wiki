@@ -10,6 +10,7 @@ Go moosing! Moose away!
 
 Please see the side bar on the right for more details.
 
+
 # Project idea
 
 Messaging board for students of the BA Dresden, as a web application to make it device independent.
