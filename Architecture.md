@@ -22,7 +22,7 @@ Additional, there are some pre-defined elements (snippets) in `partials/` that c
 
 # Model
 
-The model consists of several entity classes. We use Doctrine2 ORM for storing these entities in a database.
+The model consists of several entity classes. We use [Doctrine2 ORM](http://www.doctrine-project.org/projects/orm.html) for storing these entities in a database.
 
 All entity classes should extend `AbstractEntity` and use the namespace `Entity`. `AbstractEntity` provides common functionality and also contains the `id` attribute every entity should have.
 
@@ -51,3 +51,5 @@ All controllers should extend `AbstractServlet` and use the namespace `Servlet`.
 `AbstractServlet` provides one abstract method that needs to be implemented: `rest` that is called both for GET as well as for POST requests. For now we do not need anything complex, so the API does not make a distinction between GET/POST/... The `rest` method must return the HTTP status code.
 
 `AbstractServlet` also defines `getData` for accessing GET/POST data, `setError` for responding with an error message.
+
+Authorization is not implemented currently, but when it becomes necessary, it should be handled by `AbstractServlet` which would check for a `user` and `pass` parameter and when present, fetch the corresponding user entity.
