@@ -22,8 +22,28 @@ Additional, there are some pre-defined elements (snippets) in `partials/` that c
 
 # Model
 
+The model consists of several entity classes. We use Doctrine2 ORM for storing these entities in a database.
+
+All entity classes should extend `AbstractEntity` and use the namespace `Entity`. `AbstractEntity` provides common functionality and also contains the `id` attribute every entity should have.
+
 # Controller
+
+A controller is a publicly available php file residing in `public/controller` responsible for handling HTTP requests, fetching or storing data and delivering a view as the reponse to the request.
+
+All controllers should extend `AbstractController` and use the namespace `Controller`.
 
 # DAO
 
+Data access object. For now mainly a set of helper classes for abstracting the EntityManager, containing methods for retrieving entities by certain criteria, eg. by their username. 
+
+All controllers should extend `AbstractDao` and use the namespace `Dao`.
+
+A Dao is instantiated with the constructor defined by `AbstractDao` and is passed a reference to the current context. Subclasses usually do not need to define a constructor, but if they do, they must call `parent::__construct`.
+
 # Servlets
+
+Servlets are similar to controllers, but come without a session and are a simple REST API.
+
+All controllers should extend `AbstractServlet` and use the namespace `Servlet`.
+
+`AbstractServlet` provides one abstract method that needs to be implemented: `rest`
