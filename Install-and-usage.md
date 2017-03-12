@@ -83,4 +83,6 @@ Should be mostly rather straightforward, just copy the entire `baryllium` folder
 
 For now, you need to run doctrine2 update manually to prepare the database, see above.
 
-Also, you should configure your web server so that the `baryllium/php/private` folder is not accessibly publically.
+## Security concerns
+
+You should configure your web server so that the `private`  and `vendor` folder as well as the `/cli-config.php` file is not accessibly publicly.
