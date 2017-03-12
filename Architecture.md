@@ -40,6 +40,8 @@ All controllers should extend `AbstractDao` and use the namespace `Dao`.
 
 A Dao is instantiated with the constructor defined by `AbstractDao` and is passed a reference to the current context. Subclasses usually do not need to define a constructor, but if they do, they must call `parent::__construct`.
 
+Subclasses must at least implement the method `getEntityName` which should return the fully qualified class name of the corresponding entity. For example, the `UserDao` returns `Entity\User`.
+
 # Servlets
 
 Servlets are similar to controllers, but come without a session and are a simple REST API.
