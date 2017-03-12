@@ -15,3 +15,4 @@ Some general remarks and guidelines, though, follow:
 * Prefer `foreach` over `for` when possible. Less mistakes, fun to write and read, and most importantly more idiomatic.
 * At least one empty line between functions.
 * Indendation is either a tab or exactly 4 spaces. We can reformat with out favourite IDE anyways. When you use tabs, set the tab width to 4 spaces.
+* Prefer `'` quoted strings over `"` quoted strings.
