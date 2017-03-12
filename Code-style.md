@@ -13,6 +13,7 @@ Some general remarks and guidelines, though, follow:
 * Do not nest needlessly, and do not make functions too long (more than 20-40 lines). Refactor often, but think about whether it makes sense.
 * That should go without saying, but always add the modifiers private/protected/public. Prefer private when possible.
 * Prefer `foreach` over `for` when possible. Less mistakes, fun to write and read, and most importantly more idiomatic.
+* Put a `use` statement at the beginning of the file and use only the simple name of the class, when possible. Of course, this is not possible when you need two different classes with the same name.
 * At least one empty line between functions.
 * Indendation is either a tab or exactly 4 spaces. We can reformat with out favourite IDE anyways. When you use tabs, set the tab width to 4 spaces.
 * Prefer `'` quoted strings over `"` quoted strings.
