@@ -1,6 +1,6 @@
 Let us not overdo it.
 
-Mainly NetBeans default. You can format code in NetBeans by highlighting the code and pressing `Alt`Shift+F`. You can also set up CodeSniffer, Code Standards Fixer (psr2/default) and Mess Detector within NetBeans. Abide by these standards.
+Mainly NetBeans default. You can format code in NetBeans by highlighting the code and pressing `Alt+Shift+F`. You can also set up CodeSniffer, Code Standards Fixer (`psr2/default`) and Mess Detector within NetBeans. Abide by these standards.
 
 Some general remarks and guidelines, though, follow:
 
