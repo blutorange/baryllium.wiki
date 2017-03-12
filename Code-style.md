@@ -8,7 +8,7 @@ Some general remarks and guidelines, though, follow:
 * Naming conventions: Instance variables, local variables and function names `lowerCamelCase`, class/type names and namespaces `UpperCamelCase`, and static class variables `ALL_CAPS`.
 * No hard column limit (number of characters in a line), but try and be sensible and aim for about at most 80 chars/line.
 * Aim for one action per statement, use some intermediate variables and don't build a monster statement. Chaining with builders or other classes is ok, but use multiple lines.
-* Instance variables at the top of a class, followed by an optional constructor, followed by instance methods, followed by static functions.
+* Put instance variables at the top of a class, followed by an optional constructor, followed by instance methods, followed by static functions.
 * Don't comment individual lines, but comment (a) methods, (b) classes, and (c) hard-to-understand code blocks/algorithms.
 * Do not nest needlessly, and do not make functions too long (more than 20-40 lines). Refactor often, but think about whether it makes sense.
 * That should go without saying, but always add the modifiers private/protected/public. Prefer private when possible.
