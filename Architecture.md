@@ -46,4 +46,6 @@ Servlets are similar to controllers, but come without a session and are a simple
 
 All controllers should extend `AbstractServlet` and use the namespace `Servlet`.
 
-`AbstractServlet` provides one abstract method that needs to be implemented: `rest`
+`AbstractServlet` provides one abstract method that needs to be implemented: `rest` that is called both for GET as well as for POST requests. For now we do not need anything complex, so the API does not make a distinction between GET/POST/... The `rest` method must return the HTTP status code.
+
+`AbstractServlet` also defines `getData` for accessing GET/POST data, `setError` for responding with an error message.
