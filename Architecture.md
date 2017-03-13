@@ -20,6 +20,10 @@ Additional, there are some pre-defined elements (snippets) in `partials/` that c
 * partials/messages.php Element that renders the array of messages given via bootstraps `alert alert-success alert-info alert-warning alert-danger`.
 * partials/input.php A simple input field using parsley for validation.
 
+## Localization
+
+I18n is supported via *.po files for each language. See [Localization](https://github.com/blutorange/baryllium/wiki/Localization).
+
 # Model
 
 The model consists of several entity classes. We use [Doctrine2 ORM](http://www.doctrine-project.org/projects/orm.html) for storing these entities in a database.
