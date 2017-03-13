@@ -7,9 +7,11 @@ The main language files are located at `resource/locale/languageTag/LC_MESSAGES/
 There is also a file for Parsley, the form validation we use engine, at `resource/locale/020-parsley-languageTag.js`. This contains some common error messages for Parsley. Parsley also allows you to define custom error messages, these are stored in the PO files.
 
 
-## Using localizable strings in templates
+## Using localizable strings
 
-The `MainExtension` adds a method `gettext` to templates you can use to localize strings. For this to work, the template variables `translator` must be set to a `Gettext\Translator` instance. When rendering templates via `AbstractController::renderTemplate`, the variable is set automatically, using the current language from the session or URL parameters.
+For templates, the `MainExtension` adds a method `gettext` to templates you can use to localize strings. For this to work, the template variables `translator` must be set to a `Gettext\Translator` instance. When rendering templates via `AbstractController::renderTemplate`, the variable is set automatically, using the current language from the session or URL parameters.
+
+If you need to access localizable strings from within a controller, use `$this->getTranslator()->gettext()`.
 
 ## Variables
 
