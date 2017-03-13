@@ -6,6 +6,8 @@ The main language files are located at `resource/locale/languageTag/LC_MESSAGES/
 
 There is also a file for Parsley, the form validation we use engine, at `resource/locale/020-parsley-languageTag.js`. This contains some common error messages for Parsley. Parsley also allows you to define custom error messages, these are stored in the PO files.
 
+You can also download this [handy PO editor](https://poedit.net) and make your life easier. With debian, you can install it via `apt-get install poedit`. 
+
 
 ## Using localizable strings
 
