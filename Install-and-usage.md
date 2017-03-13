@@ -86,3 +86,7 @@ For now, you need to run doctrine2 update manually to prepare the database, see 
 ## Security concerns
 
 You should configure your web server so that the `private`  and `vendor` folder as well as the `/cli-config.php` file is not accessibly publicly.
+
+## Setting the context path
+
+Open `private/bootstrap.php` and change the value of the variable `contextPath` so that it points to the base durectory on the server where you put the project, ie. the durectory which contains `composer.json`.
