@@ -42,3 +42,4 @@ See also our [issues page](https://github.com/blutorange/baryllium/issues). Here
 * Search
 * Newsletter
 * Entity encryption
+* Tutorial for new registered users (explanation of the functions)
