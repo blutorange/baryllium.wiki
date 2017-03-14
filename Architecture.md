@@ -30,6 +30,8 @@ The model consists of several entity classes. We use [Doctrine2 ORM](http://www.
 
 All entity classes should extend `AbstractEntity` and use the namespace `Entity`. `AbstractEntity` provides common functionality and also contains the `id` attribute every entity should have.
 
+![Entity relationship model illustrating the relationship between the entities user, forum, thread, post, mail, document, tag.](https://github.com/blutorange/baryllium/raw/master/planning/ERM.png)
+
 # Controller
 
 A controller is a publicly available php file residing in `public/controller` responsible for handling HTTP requests, fetching or storing data and delivering a view as the reponse to the request.
