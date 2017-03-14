@@ -24,7 +24,7 @@ Once you have installed composer, open NetBeans and navigate to tools->options->
 
 Now you can do a right click on the project and run composer from there. Do a Composer->Update(dev), wait until it is finished, followed by a Composer->Install(dev) to download all the required libraries.
 
-Composer places downloaded dependencies in the directory /vendor. Later, we are going to need some of these files.
+Composer places downloaded dependencies in the directory `baryllium/vendor`. Later, we are going to need some of these files.
 
 ## Doctrine2 ORM
 
@@ -66,7 +66,7 @@ We use the CSS preprocessor LESS for our stylesheets. Follow the [instructions f
 
 First of all, make sure the appropriate driver for the database is installed on your system.
 
-The configuration file is located under `baryllium/config/phinx.yml`. These settings should be self-explanatory, so here is just a short description. You can set up three different database configurations, currently the one marked as `default_database` is used.
+The configuration file is located under `baryllium/private/config/phinx.yml`. These settings should be self-explanatory, so here is just a short description. You can set up three different database configurations, currently the one marked as `default_database` is used.
 
 Options:
 * adapter: The database system or type.
@@ -85,8 +85,8 @@ For now, you need to run doctrine2 update manually to prepare the database, see 
 
 ## Security concerns
 
-You should configure your web server so that the `private`  and `vendor` folder as well as the `/cli-config.php` file is not accessibly publicly.
+You should configure your web server so that the `private`  and `vendor` folder as well as the `baryllium/cli-config.php` file is not accessibly publicly.
 
 ## Setting the context path
 
-Open `private/bootstrap.php` and change the value of the variable `contextPath` so that it points to the base durectory on the server where you put the project, ie. the durectory which contains `composer.json`.
+Open `private/bootstrap.php` and change the value of the variable `contextPath` so that it points to the base directory on the server where you put the project, ie. the durectory which contains `composer.json`.
