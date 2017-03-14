@@ -4,7 +4,7 @@ This page should provide you with a quick overview of the individual components 
 
 This project is loosely based upon the MVC (model-view-controller) principle. The controller (php) receives HTTP requests and processes them. The view, HTML templates with embedded PHP, takes care of presenting data to the user. Finally, the model (entity classes) represents the abstract data structure.
 
-![Diagram illustrating how the browser interacts with the server via HTTP requests, model-view-controller architecture on the server](https://github.com/blutorange/baryllium/raw/master/planning/RequestMVCArchitecture.png)
+[![Activity diagram illustrating how the browser interacts with the server via HTTP requests, model-view-controller architecture on the server](https://github.com/blutorange/baryllium/raw/master/planning/RequestMVCArchitecture.png)](https://github.com/blutorange/baryllium/raw/master/planning/RequestMVCArchitecture.png)
 
 # View
 
@@ -30,7 +30,7 @@ The model consists of several entity classes. We use [Doctrine2 ORM](http://www.
 
 All entity classes should extend `AbstractEntity` and use the namespace `Entity`. `AbstractEntity` provides common functionality and also contains the `id` attribute every entity should have.
 
-![Entity relationship model illustrating the relationship between the entities user, forum, thread, post, mail, document, tag.](https://github.com/blutorange/baryllium/raw/master/planning/ERM.png)
+[![Entity relationship model illustrating the relationship between the entities user, forum, thread, post, mail, document, tag.](https://github.com/blutorange/baryllium/raw/master/planning/ERM.png)](https://github.com/blutorange/baryllium/raw/master/planning/ERM.png)
 
 # Controller
 
