@@ -1,10 +1,12 @@
 The backend uses php. Client side wise we make use HTML/JS/CSS (duh!), but with several frameworks and libraries shortly described below.
 
-# Bootstrap
+# Frameworks / Libraries
+
+## Bootstrap
 
 [bootstrap](http://getbootstrap.com/) is the most popular HTML, CSS, and JS framework for developing responsive, mobile first projects on the web. Used for the layout and design.
 
-# Parsley
+## Parsley
 
 [Parsley](http://parsleyjs.org/), the ultimate JavaScript form validation library takes care of our form validation needs. There are no complex forms requiring complex logic and custom solutions. It is also not too hard to integrate with bootstrap, some default classes need to be changed.
 
@@ -38,7 +40,18 @@ The form needs the attributes `novalidate` and `data-bootstrap-parsley`. Integra
 
 The form elements use predefined templates so that they all look and feel the same. You also don't have to worry about setting classes this way.
 
-# jQuery
+## jQuery
 
 [jQuery](http://api.jquery.com/) is useful for custom JavaScript, DOM manipulations, ajax requests, and also makes some utility functions available.
 
+## Bootstrap Markdown
+
+[Bootstrap markdown](http://www.codingdrama.com/bootstrap-markdown/) is a markdown editor for editing posts that integrates well with bootstrap and looks nice on mobile devices as well, not to mention it also *works* well on mobile devices.
+
+## Font awesome
+
+[http://fontawesome.io/](http://fontawesome.io/) is a set of icons we use.
+
+# Navigation and Layout
+
+[![An illustration of the UI layout and how the user navigates between pages](https://github.com/blutorange/baryllium/raw/master/planning/Mockups.png)](https://github.com/blutorange/baryllium/raw/master/planning/Mockups.png)
