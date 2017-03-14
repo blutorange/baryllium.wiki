@@ -39,6 +39,7 @@ See also our [issues page](https://github.com/blutorange/baryllium/issues). Here
 * Download area, for managing documents, viewing documents, uploading.
   * Possibly with support for dropbox
   * Tags for each file, more meta data such as name, topic, course etc.
+* Possibly [Dropbox](https://www.dropbox.com/developers-v1/core/start/php) and [Google Calendar](https://developers.google.com/google-apps/calendar/quickstart/php) integration
 * Search
 * Newsletter
 * Entity encryption
