@@ -14,7 +14,7 @@ See also our [issues page](https://github.com/blutorange/baryllium/issues). Here
   * __Resolve possible copyright issues__, uploaded files must not be accessible by the general public
   * Terms and conditions (AGB)
   * Privacy policy
-* [Push notifications](https://www.cronj.com/blog/browser-push-notifications-using-javascript/), [Browser push](https://lahiiru.github.io/browser-push/), [push API](https://www.w3.org/TR/push-api/). But perhaps we could just register a [service worker](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerRegistration/showNotification) that checks for updates every half an hour or so?
+* [Push notifications](https://www.cronj.com/blog/browser-push-notifications-using-javascript/), [Browser push](https://lahiiru.github.io/browser-push/), [push API](https://www.w3.org/TR/push-api/). <s>But perhaps we could just register a [service worker](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorkerRegistration/showNotification) that checks for updates every half an hour or so?</s>
 * Home page
   * Menu (dining hall) -> see https://openmensa.org/#6/51.128/10.426
   * BA schedule (list of courses)
