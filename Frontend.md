@@ -62,6 +62,6 @@ The form elements use predefined templates so that they all look and feel the sa
 * Registration, login, delete account
 * Dashboard (News, Forum, Mensa, Schedule, Grades)
 * Settings (User settings, campus dual etc.)
-* Forum, Forum list, thread list, posts: Message posted by User on date
+* Forum, Forum list, thread list, posts: Message posted by User on date, deleting posts
 * User list
 * Private messaging
