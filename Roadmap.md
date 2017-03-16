@@ -1,8 +1,11 @@
 As we are trying out agile development methods, our goals are not yet set in stone. Basically, here we are brainstorming new ideas and features. This should serve as a list and reminder of ideas that may or may not get implemented.
 
+# Story cards
 [Story cards ](https://github.com/blutorange/baryllium/projects) are more specific requirements we intend to implement, viewed from the user's perspective.
 
 See also our [issues page](https://github.com/blutorange/baryllium/issues). Here we keep track technical issues, requirements and todos that result from the story cards.
+
+We give points to each story card indicating how long we estimate these tasks to take. One point is half an hour. There are also the following three priorities: `urgent`, `medium`, `nice-to-have`.
 
 # Change log
 
