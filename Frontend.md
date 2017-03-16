@@ -55,3 +55,13 @@ The form elements use predefined templates so that they all look and feel the sa
 # Navigation and Layout
 
 [![An illustration of the UI layout and how the user navigates between pages](https://github.com/blutorange/baryllium/raw/master/planning/Mockups.png)](https://github.com/blutorange/baryllium/raw/master/planning/Mockups.png)
+
+## Pages
+
+* Main Layout (Menu bar, header, footer, logo)
+* Registration, login, delete account
+* Dashboard (News, Forum, Mensa, Schedule, Grades)
+* Settings (User settings, campus dual etc.)
+* Forum, Forum list, thread list, posts: Message posted by User on date
+* User list
+* Private messaging
