@@ -1,0 +1,1 @@
+[![An UML sequence diagram illustrating the HTTP requests necessary to access data from CampusDual](https://github.com/blutorange/baryllium/raw/master/planning/CampusDualLogin.png)](https://github.com/blutorange/baryllium/raw/master/planning/CampusDualLogin.png)
