@@ -57,13 +57,13 @@ For example, to validate that a username is not empty, consists only of letters,
 
 And in your `i18n.po` file:
 
-    msgid "user.username.empty"
+    msgid "validation.user.username.empty"
     msgstr "Username must not be empty."
 
-    msgid "user.username.maxlength"
+    msgid "validation.user.username.maxlength"
     msgstr "Username must not be longer than {limit} characters."
 
-    msgid "user.username.pattern"
+    msgid "validation.user.username.pattern"
     msgstr "Username must contain only letter, digits, and underscores."
 
 # View Model
