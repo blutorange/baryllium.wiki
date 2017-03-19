@@ -32,7 +32,7 @@ All entity classes should extend `AbstractEntity` and use the namespace `Entity`
 
 [![Entity relationship model illustrating the relationship between the entities user, forum, thread, post, mail, document, tag.](https://github.com/blutorange/baryllium/raw/master/planning/ERM.png)](https://github.com/blutorange/baryllium/raw/master/planning/ERM.png)
 
-# Validation
+## Validation
 
 Validation makes use of [Symfony's validators](http://symfony.com/doc/current/validation.html). First of all, the use statement `use Symfony\Component\Validator\Constraints as Assert;` at the top of the file. For each property, you can then add one or more validation annotations. A [list of all all available validators can be found on the Symfony help pages](http://symfony.com/doc/current/validation.html). I18n is done by providing the i18n key as the message, for example `user.username.empty`. All these keys are prefixed with `validation`, so you should use `validation.user.username.empty` in the `i18n.po` files.
 
