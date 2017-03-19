@@ -24,13 +24,17 @@ Additional, there are some pre-defined elements (snippets) in `partials/` that c
 
 I18n is supported via *.po files for each language. See [Localization](https://github.com/blutorange/baryllium/wiki/Localization).
 
-# Model
+# Domain Model
 
-The model consists of several entity classes. We use [Doctrine2 ORM](http://www.doctrine-project.org/projects/orm.html) for storing these entities in a database.
+The domain model consists of several entity classes. We use [Doctrine2 ORM](http://www.doctrine-project.org/projects/orm.html) for storing these entities in a database.
 
 All entity classes should extend `AbstractEntity` and use the namespace `Entity`. `AbstractEntity` provides common functionality and also contains the `id` attribute every entity should have.
 
 [![Entity relationship model illustrating the relationship between the entities user, forum, thread, post, mail, document, tag.](https://github.com/blutorange/baryllium/raw/master/planning/ERM.png)](https://github.com/blutorange/baryllium/raw/master/planning/ERM.png)
+
+# View Model
+
+TO BE WRITTEN
 
 # Controller
 
