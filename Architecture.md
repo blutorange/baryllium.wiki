@@ -20,7 +20,7 @@ Additional, there are some pre-defined elements (snippets) in `partials/` that c
 * partials/messages.php Element that renders the array of messages given via bootstraps `alert alert-success alert-info alert-warning alert-danger`.
 * partials/input.php A simple input field using parsley for validation.
 
-## Localization
+## Localisation
 
 I18n is supported via *.po files for each language. See [Localization](https://github.com/blutorange/baryllium/wiki/Localization).
 
@@ -31,6 +31,40 @@ The domain model consists of several entity classes. We use [Doctrine2 ORM](http
 All entity classes should extend `AbstractEntity` and use the namespace `Entity`. `AbstractEntity` provides common functionality and also contains the `id` attribute every entity should have.
 
 [![Entity relationship model illustrating the relationship between the entities user, forum, thread, post, mail, document, tag.](https://github.com/blutorange/baryllium/raw/master/planning/ERM.png)](https://github.com/blutorange/baryllium/raw/master/planning/ERM.png)
+
+# Validation
+
+Validation makes use of [Symfony's validators](http://symfony.com/doc/current/validation.html). First of all, the use statement `use Symfony\Component\Validator\Constraints as Assert;` at the top of the file. For each property, you can then add one or more validation annotations. A [list of all all available validators can be found on the Symfony help pages](http://symfony.com/doc/current/validation.html). I18n is done by providing the i18n key as the message, for example `user.username.empty`. All these keys are prefixed with `validation`, so you should use `validation.user.username.empty` in the `i18n.po` files.
+
+For example, to validate that a username is not empty, consists only of letters, digits, and underscores, and is at most 32 characters, you can add the following three annotations:
+
+```php
+    <?php
+    /**
+      * @Entity
+      * @Table(name="user")
+      */
+    class User {
+        /**
+          * @Column(name="username", type="string", length=32, nullable=false, unique=true)
+          * @Assert\NotBlank(message="user.username.empty")
+          * @Assert\Length(max=32, maxMessage="user.username.maxlength")
+          * @Assert\Regex(pattern="/^[a-zA-Z0-9_]+$/", message="user.username.pattern")
+          */
+        protected $username;
+    }
+```
+
+And in your `i18n.po` file:
+
+    msgid "user.username.empty"
+    msgstr "Username must not be empty."
+
+    msgid "user.username.maxlength"
+    msgstr "Username must not be longer than {limit} characters."
+
+    msgid "user.username.pattern"
+    msgstr "Username must contain only letter, digits, and underscores."
 
 # View Model
 
