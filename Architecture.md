@@ -24,6 +24,8 @@ Additional, there are some pre-defined elements (snippets) in `partials/` that c
 * partials/messages.php Element that renders the array of messages given via bootstraps `alert alert-success alert-info alert-warning alert-danger`.
 * partials/input.php A simple input field using parsley for validation.
 
+[![A structure diagram showing the relationship between different Plates templates](https://github.com/blutorange/baryllium/raw/master/planning/Templating.png)](https://github.com/blutorange/baryllium/raw/master/planning/Templating.png)
+
 ## Localisation
 
 I18n is supported via *.po files for each language. See [Localization](https://github.com/blutorange/baryllium/wiki/Localization).
