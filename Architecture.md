@@ -78,9 +78,17 @@ TO BE WRITTEN
 
 # Controller
 
-A controller is a publicly available php file residing in `public/controller` responsible for handling HTTP requests, fetching or storing data and delivering a view as the reponse to the request.
+A controller is a publicly available php file residing in `public/controller` responsible for handling HTTP requests, fetching or storing data and delivering a view as the response to the request.
 
 All controllers should extend `AbstractController` and use the namespace `Controller`.
+
+Each controller must implement the `doGet` and `doPost` method. It also gets passed an object of type `HttpResponseInterface`. This response object should be used to build the response. **Do not use echo or var_dump yourself.** As a replacement for `var_dump` for debugging purposes, you may use `DebugUtil::dump`.
+
+## Authorization
+
+By default, every page requires the user to be signed in. When he is not, he is redirected to the login page. You may allow a page to be accessible publicly by override the method `AbstractController::getRequiresLogin()`.
+
+Some pages may be accessible only to some users. When a controller finds that a user is not authorised to access the requested content, the controller may throw a `PermissionsException`. The superclass takes care of displaying an appropriate error message.
 
 # DAO
 
