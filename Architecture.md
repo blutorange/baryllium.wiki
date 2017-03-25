@@ -90,6 +90,8 @@ By default, every page requires the user to be signed in. When he is not, he is 
 
 Some pages may be accessible only to some users. When a controller finds that a user is not authorised to access the requested content, the controller may throw a `PermissionsException`. The superclass takes care of displaying an appropriate error message.
 
+Also note that all `assert*` methods from `PermissionsUtil` already throw this exception.
+
 # DAO
 
 Data access object. For now mainly a set of helper classes for abstracting the EntityManager, containing methods for retrieving entities by certain criteria, eg. by their username. 
