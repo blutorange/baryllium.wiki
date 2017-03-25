@@ -1,5 +1,9 @@
 This page should provide you with a quick overview of the individual components (and classes) and how they work together. 
 
+# Classes
+
+[![UML class diagram illustrating the interaction between the different classes](https://github.com/blutorange/baryllium/raw/master/planning/Class.png)](https://github.com/blutorange/baryllium/raw/master/planning/Class.png)
+
 # MVC
 
 This project is loosely based upon the MVC (model-view-controller) principle. The controller (php) receives HTTP requests and processes them. The view, HTML templates with embedded PHP, takes care of presenting data to the user. Finally, the model (entity classes) represents the abstract data structure.
