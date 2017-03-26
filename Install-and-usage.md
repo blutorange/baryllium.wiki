@@ -93,6 +93,16 @@ Open `private/bootstrap.php` and change the value of the variable `contextPath` 
 
 # Running the installer
 
-Make sure you did not block the `private` directory first. Now go to `private/php/setup/setup.php`. Enter the details for your database connection and click submit. The installer script now tries to connect to the database and create the schema. When an error occurs, it will be shown. When the schema was created successfully, the configuration is written to the configuration file `private/config/phinx.yml`. You may get an error if you (or rather the user running the web server) lacks the proper permissions.
+Make sure you did not block the `private` directory first. Now go to `private/php/setup/setup.php`. Enter the details for your database connection and click submit. The installer script now tries to connect to the database and create the schema. When an error occurs, it will be shown. When the schema was created successfully, the configuration is written to the configuration file `private/config/phinx.yml`. This configuration file may also be edited manually later. You may get an error if you (or rather the user running the web server) lacks the proper permissions.
 
-Afterwards, you can create your first user who is also the site adminstrator with global rights. Use this account to appoint study group administrators etc.
+Afterwards, you can create your first user who is also the site adminstrator with global rights. It is used for managing the application.
+
+# Configuring tasks (Cron / Windows Task Scheduler)
+
+This application makes use of [crunz](https://github.com/lavary/crunz), a task scheduler for PHP. You only ever need to configure one task with Cron or Windows Task Scheduler. This task launches `crunz`, which in turn launches other tasks.
+
+See the [official page](https://github.com/lavary/crunz) for more details. In short, have the command  `baryllium/vendor/bin/crunz schedule:run` be executed **every minute** and you are good to go. For cron, the configuration looks like this:
+
+    * * * * * path/to/installation/baryllium/vendor/bin/crunz schedule:run
+
+The crunz configuration file is found at `baryllium/crunz.yml`. You may change the log settings here if you want. By default, no log files are written.
