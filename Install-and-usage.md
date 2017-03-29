@@ -106,3 +106,9 @@ See the [official page](https://github.com/lavary/crunz) for more details. In sh
     * * * * * path/to/installation/baryllium/vendor/bin/crunz schedule:run
 
 The crunz configuration file is found at `baryllium/crunz.yml`. You may change the log settings here if you want. By default, no log files are written.
+
+## Dining hall loader tasks
+
+Eventually, there will be an interface. For now, if you want to update the menu from the Mensa Johannstadt automatically every, add an entry to the scheduledevent row:
+
+    insert into scheduledevent values(REPLACE_WITH_UNIQUE_ID, 'Extension\\DiningHall\\MensaJohannstadtLoader', 'Updates the menu for the Mensa Johannstadt', null, 'dhall', 'load', true)
