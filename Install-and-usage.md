@@ -109,6 +109,6 @@ The crunz configuration file is found at `baryllium/crunz.yml`. You may change t
 
 ## Dining hall loader tasks
 
-Eventually, there will be an interface. For now, if you want to update the menu from the Mensa Johannstadt automatically every, add an entry to the scheduledevent row:
+Eventually, there will be an interface. For now, if you want to update the menu from the Mensa Johannstadt automatically every, add an entry to the table `scheduledevent`:
 
     insert into scheduledevent values(REPLACE_WITH_UNIQUE_ID, 'Extension\\DiningHall\\MensaJohannstadtLoader', 'Updates the menu for the Mensa Johannstadt', null, 'dhall', 'load', true)
