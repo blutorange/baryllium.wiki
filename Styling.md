@@ -34,7 +34,8 @@ Use reasonable nesting:
             }
         }
     }
-}
+    }
 
 class name: .your-class (hyphen)
+
 ID name: #your_id (underscore)
