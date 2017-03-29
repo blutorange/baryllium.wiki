@@ -10,16 +10,16 @@ https://fonts.googleapis.com/css?family=Overpass
 
 Use less mixins for more than 2 properties, example: 
     .mixin-border {
-border-style: solid;
-border-width: 1px;
-border-bottom-width: 4px;
-} 
+    border-style: solid;
+    border-width: 1px;
+    border-bottom-width: 4px;
+    } 
 
     .your-class {
-padding...
-color...
-.mixin-border;
-}
+     padding...
+    color...
+    .mixin-border;
+    }
 
 Use less variables for colors or sizes. 
 
