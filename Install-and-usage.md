@@ -79,17 +79,17 @@ The configuration file is located at `baryllium/private/config/phinx.yml`. These
 Please note that you can change most of these settings during setup and from the administration page.
 
 Mail options:
-* System mail address: The mail address (FROM header) used for sending system mails.
+* system_mail_address: The mail address (FROM header) used for sending system mails.
 * mail: PHP or an external SMTP server. When you select the later, you can enter the SMTP settings.
 * smtp: SMTP options
-** host
-** port
-** user
-** pass
-** secure: true for SSL, false for TLS
-** persistent: Whether the connection should be persistent (?)
-** timeout: Connection timeout in seconds.
-** bindto: [Used to specify the IP address (either IPv4 or IPv6) and/or the port number that PHP will use to access the network. The syntax is ip:port for IPv4 addresses, and [ip]:port for IPv6 addresses. Setting the IP or the port to 0 will let the system choose the IP and/or port.](http://php.net/manual/en/context.socket.php)
+  * host
+  * port
+  * user
+  * pass
+  * secure: true for SSL, false for TLS
+  * persistent: Whether the connection should be persistent (?)
+  * timeout: Connection timeout in seconds.
+  * bindto: [Used to specify the IP address (either IPv4 or IPv6) and/or the port number that PHP will use to access the network. The syntax is ip:port for IPv4 addresses, and [ip]:port for IPv6 addresses. Setting the IP or the port to 0 will let the system choose the IP and/or port.](http://php.net/manual/en/context.socket.php)
 
 Database options:
 * adapter: The database system or type.
