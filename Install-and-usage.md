@@ -80,7 +80,7 @@ Please note that you can change most of these settings during setup and from the
 
 Mail options:
 * system_mail_address: The mail address (FROM header) used for sending system mails.
-* mail: PHP or an external SMTP server. When you select the later, you can enter the SMTP settings.
+* mail: May be either `php` or `smtp`, for the default PHP mailer or an external SMTP server. When you select the later, you can enter the SMTP settings.
 * smtp: SMTP options
   * host
   * port
