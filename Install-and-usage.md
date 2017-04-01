@@ -108,7 +108,9 @@ For now, you need to run doctrine2 update manually to prepare the database, see 
 
 ## Security concerns
 
-You should configure your web server so that the `private`  and `vendor` folder as well as the `baryllium/cli-config.php` file is not accessibly publicly.
+You should configure your web server so that the `private`  and `vendor` directory as well as the file `/crunz.yml` are not accesible publicly.
+
+@deployers The file `baryllium/cli-config.php` should be deleted. You should also delete the directories `docs`, `nbproject` and `planning`. (@contributors: Do not delete these files on github!)
 
 ## Setting the context path
 
