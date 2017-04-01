@@ -91,6 +91,10 @@ You should configure your web server so that the `private`  and `vendor` folder 
 
 Open `private/bootstrap.php` and change the value of the variable `contextPath` so that it points to the base directory on the server where you put the project, ie. the durectory which contains `composer.json`.
 
+## Logging
+
+By default, the log is written to `baryllium/private/logs`, but you can change the path in settings file `baryllium/private/config/phinx.yml`. For each mode (production, development, testing), you can set the key `logfile` to the path of the logfile.
+
 # Running the installer
 
 Make sure you did not block the `private` directory first. Now go to `private/php/setup/setup.php`. Enter the details for your database connection and click submit. The installer script now tries to connect to the database and create the schema. When an error occurs, it will be shown. When the schema was created successfully, the configuration is written to the configuration file `private/config/phinx.yml`. This configuration file may also be edited manually later. You may get an error if you (or rather the user running the web server) lacks the proper permissions.
