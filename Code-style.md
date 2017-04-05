@@ -76,4 +76,5 @@ Use reasonable nesting:
 
 ## Naming
 
-Classes should be named hypen-style, eg. `your-class` or `moose-great-styling`.
+* Classes should be named hypen-style, eg. `your-class` or `moose-great-styling`.
+* ID should use underscores, eg. `your_id`, `great_form`.
