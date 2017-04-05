@@ -7,7 +7,7 @@ See also our [style guide](../wiki/Code-style) for CSS and LESS.
 * grey: ![Sample for color #cacaca](https://github.com/blutorange/baryllium/raw/master/planning/colors/colorcacaca.png) #cacaca
 * dark grey: ![Sample for color #949494](https://github.com/blutorange/baryllium/blob/13187ae533e8fe189d5b430d67cd8d73b10d4292/planning/colors/color949494.png) #949494
 
-These are already defined as LESS variables in `resources/less-import/moose-mixins.less`.
+These are already defined as LESS variables in `resources/less-import/moose-variables.less`.
 
 # Fonts
 
