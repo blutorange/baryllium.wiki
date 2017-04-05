@@ -1,4 +1,7 @@
+See also [our code style](../Code-style).
+
 # CSS
+
 
 ## Directory structure
 
@@ -13,3 +16,9 @@ The Grunt task `build` takes all these files and minifies them into one file in 
 ## Vendor prefixes
 
 As part of the Grunt build task, [autoprefixer](https://css-tricks.com/autoprefixer/) automatically adds all required vendor prefixes, so no should be used in our LESS files.
+
+# JavaScript
+
+JavaScript files reside in `resource/js`. Like CSS/LESS, they are minified by a Grunt task and put in `resource/build/js`.
+
+Our custom JavaScript can be found in `resource/js/2xx-moose-yyyy.js`. Each file contains a JavaScript module. Each module is responsible for a certain part, such as handling forms or persisting data. This way, we do not have to deal with one large JS file, can keep things organized and (hopefully) find bugs faster.
