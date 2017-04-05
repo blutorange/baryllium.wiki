@@ -11,6 +11,5 @@ These are already defined as LESS variables in `resources/less-import/moose-mixi
 
 # Fonts
 
-Font:  Overpass 
-https://fonts.googleapis.com/css?family=Overpass
+Our main font is [Overpass](http://overpassfont.org/) and it is already included via a `font-face` directive.
 
