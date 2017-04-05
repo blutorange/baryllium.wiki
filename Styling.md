@@ -1,4 +1,4 @@
-See also our [style guide](./wiki/Code-style) for CSS and LESS.
+See also our [style guide](../wiki/Code-style) for CSS and LESS.
 
 # Colors
 
