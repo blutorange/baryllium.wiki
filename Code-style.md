@@ -2,7 +2,9 @@ Let us not overdo it.
 
 Mainly NetBeans default. You can format code in NetBeans by highlighting the code and pressing `Alt+Shift+F`. You can also set up CodeSniffer, Code Standards Fixer (`psr2/default`) and Mess Detector within NetBeans. Abide by these standards.
 
-Some general remarks and guidelines, though, follow:
+Some general remarks and guidelines, though, follow.
+
+# PHP
 
 * Language: Just use English for Mary's sake. This is the de-facto standard and makes this project more accessible for everybody. As an exeption, phpDocs may be written in German when you feel very uncomfortable with English and unable to express more complicated facts. Somebody else should translate them, though.
 * Naming conventions: Instance variables, local variables and function names `lowerCamelCase`, class/type names and namespaces `UpperCamelCase`, and static class variables `ALL_CAPS`.
@@ -17,3 +19,61 @@ Some general remarks and guidelines, though, follow:
 * At least one empty line between functions.
 * Indendation is either a tab or exactly 4 spaces. We can reformat with out favourite IDE anyways. When you use tabs, set the tab width to 4 spaces.
 * Prefer `'` quoted strings over `"` quoted strings.
+
+# CSS / LESS
+
+## Mixins
+
+Use LESS mixins for more than 2 properties: 
+
+```less
+    .mixin-border {
+    border-style: solid;
+    border-width: 1px;
+    border-bottom-width: 4px;
+    } 
+
+    .your-class {
+     padding...
+    color...
+    .mixin-border;
+    }
+```
+Mixins are defined in `resources/less-import/moose-mixins.less`.
+
+## Variables
+
+Use LESS variables for colors and sizes:
+
+```less
+    @blue: #0080ff;
+    @lightgrey: #e4e4e4; 
+    @grey: #cacaca;
+    @darkgrey: #949494;
+
+    body {
+        color: @blue;
+    }
+```
+
+Mixins are be defined in `resources/less-import/moose-variables.less`.
+
+## Nesting
+
+Use reasonable nesting: 
+
+```less
+    .commentlist {
+    .comment {
+        .comment-date {
+            .comment-time {
+                color: #888;
+            }
+        }
+    }
+    }
+```
+
+## Naming
+
+Classes should be named hypen-style, eg. `your-class` or `moose-great-styling`.
