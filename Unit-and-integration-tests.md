@@ -22,7 +22,14 @@ Now you can test the VM via
 
     vagrant ssh
  
-The directory `/vagrant` on the VM points to the projects directory `git/baryllium` on the local machine.
+Exit from the shell via `exit` and halt the VM with
+
+    vagrant halt
+
+When running the tests via Grunt, it now takes care of starting up the machine automatically.
+
+- The directory `/vagrant` on the VM points to the projects directory `baryllium/` on the local machine.
+- Custom scripts to be run on startup of the VM are found at `baryllium/puphped/files/startup-always`.
 
 These tests use Selenium, a web browser automation tool. Basically, the test starts a server, opens a web browser, navigates to the page and tests it. Hence integration test, as all classes and files are working together for the final web service.
 
