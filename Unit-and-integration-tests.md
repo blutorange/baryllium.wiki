@@ -8,6 +8,8 @@ There are some limits are some classes need a HTTP context enviroment.
 
 # Integration tests
 
+First of all, `cd git/baryllium` to the project's directory.
+
 ## Vagrant
 
 Install librarian:
@@ -17,6 +19,10 @@ Install librarian:
 Apply the configuration:
 
     librarian-chef install
+
+Test the machine by issuing
+
+    vagrant up
 
 These tests use Selenium, a web browser automation tool. Basically, the test starts a server, opens a web browser, navigates to the page and tests it. Hence integration test, as all classes and files are working together for the final web service.
 
