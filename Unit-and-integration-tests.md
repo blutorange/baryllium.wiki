@@ -12,20 +12,17 @@ First of all, `cd git/baryllium` to the project's directory.
 
 ## Vagrant
 
-Install librarian:
+We use [puphpet](https://puphpet.com/) for configuration. Configuration files are stored in `baryllium/puphet`. See their website for more information.
 
-    gem install librarian-chef
-
-Apply the configuration:
-
-    librarian-chef install
-
-Test the machine by issuing
+If you haven't done so yet, initialize the VM by issuing
 
     vagrant up
 
-On the VM, the directory `/vagrant` points to the projects directory `git/baryllium` on the local machine.
+Now you can test the VM via
 
+    vagrant ssh
+ 
+The directory `/vagrant` on the VM points to the projects directory `git/baryllium` on the local machine.
 
 These tests use Selenium, a web browser automation tool. Basically, the test starts a server, opens a web browser, navigates to the page and tests it. Hence integration test, as all classes and files are working together for the final web service.
 
