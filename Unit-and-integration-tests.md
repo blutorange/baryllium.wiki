@@ -8,6 +8,16 @@ There are some limits are some classes need a HTTP context enviroment.
 
 # Integration tests
 
+## Vagrant
+
+Install librarian:
+
+    gem install librarian-chef
+
+Apply the configuration:
+
+    librarian-chef install
+
 These tests use Selenium, a web browser automation tool. Basically, the test starts a server, opens a web browser, navigates to the page and tests it. Hence integration test, as all classes and files are working together for the final web service.
 
 Uses [facebook/webdriver](https://packagist.org/packages/facebook/webdriver), see there for how to get started. You need to download the [selenium-server-standalone-x.x.x.jar](http://selenium-release.storage.googleapis.com/index.html) and run it first before you start the tests with
