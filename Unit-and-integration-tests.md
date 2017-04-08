@@ -31,6 +31,15 @@ When running the tests via Grunt, it now takes care of starting up the machine a
 - The directory `/vagrant` on the VM points to the projects directory `baryllium/` on the local machine.
 - Custom scripts to be run on startup of the VM are found at `baryllium/puphped/files/startup-always`.
 
+## Additional URL parameters
+
+- `dbg-db-md` defines the mode to use during setup. By default, a configuration file for `production` mode is created. To force testing, goto `http://192.168.56.101:8066/private/php/setup/setup.php?dbg-db-md=testing`
+- `skp-reg-ck` skips the Campus Dual check during registration. For this to work, mode must be set to `testing`: `http://192.168.56.101:8066/public/controller/register.php?skp-reg-ck=true`.
+
+## Webdriver IO
+
+Tests are written with [Webdriver IO](http://webdriver.io).
+
 These tests use Selenium, a web browser automation tool. Basically, the test starts a server, opens a web browser, navigates to the page and tests it. Hence integration test, as all classes and files are working together for the final web service.
 
 Uses [facebook/webdriver](https://packagist.org/packages/facebook/webdriver), see there for how to get started. You need to download the [selenium-server-standalone-x.x.x.jar](http://selenium-release.storage.googleapis.com/index.html) and run it first before you start the tests with
