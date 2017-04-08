@@ -10,9 +10,13 @@ There are some limits are some classes need a HTTP context enviroment.
 
 First of all, `cd git/baryllium` to the project's directory.
 
+## NodeJS and NPM
+
+Install [NodeJS](https://nodejs.org/en/). This should also install NPM. Open a terminal / command line and make sure you can run the command `node` and `npm`. Run a `composer install-dev` to install all NPM dependencies.
+
 ## Vagrant
 
-We use [puphpet](https://puphpet.com/) for configuration. Configuration files are stored in `baryllium/puphet`. See their website for more information.
+Vagrant creates a virtual machine and sets it up, so that it can be used as a test server. We use [puphpet](https://puphpet.com/) for configuration. Configuration files are stored in `baryllium/puphet`. See their website for more information.
 
 If you haven't done so yet, initialize the VM by issuing
 
@@ -26,10 +30,12 @@ Exit from the shell via `exit` and halt the VM with
 
     vagrant halt
 
-When running the tests via Grunt, it now takes care of starting up the machine automatically.
-
 - The directory `/vagrant` on the VM points to the projects directory `baryllium/` on the local machine.
 - Custom scripts to be run on startup of the VM are found at `baryllium/puphped/files/startup-always`.
+
+## Grunt
+
+Grunt now takes care of starting up the VM automatically. Just run the `testIntegration` Grunt task.
 
 ## Additional URL parameters
 
@@ -39,6 +45,8 @@ When running the tests via Grunt, it now takes care of starting up the machine a
 ## Webdriver IO
 
 Tests are written with [Webdriver IO](http://webdriver.io).
+
+# OUTDATED, NOT USED ANYMORE
 
 These tests use Selenium, a web browser automation tool. Basically, the test starts a server, opens a web browser, navigates to the page and tests it. Hence integration test, as all classes and files are working together for the final web service.
 
