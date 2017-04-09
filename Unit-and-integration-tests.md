@@ -10,6 +10,10 @@ There are some limits are some classes need a HTTP context enviroment.
 
 First of all, `cd git/baryllium` to the project's directory.
 
+## Web browser drivers
+
+Download [Chromedriver](https://sites.google.com/a/chromium.org/chromedriver/), [Geckodriver](https://github.com/mozilla/geckodriver/releases), and [PhantomJS](http://phantomjs.org/download.html) and make sure they are in your path, ie. you can run them on the command line via `chromedriver`, `geckodriver`, and `phantomjs`, respectively.
+
 ## NodeJS and NPM
 
 Install [NodeJS](https://nodejs.org/en/). This should also install NPM. Open a terminal / command line and make sure you can run the command `node` and `npm`. Run a `composer install-dev` to install all NPM dependencies.
