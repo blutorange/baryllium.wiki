@@ -49,9 +49,9 @@ Allure visualizes our test results and reports. You can use the standalon comman
 
 Now you can view the test results:
 
-    mkdir /tmp/allure && allure generate private/test/wdio/report/ /tmp/allure && allure report open
+    mkdir -p  private/test/wdio/allure-report/ && allure generate private/test/wdio/report/ -o private/test/wdio/allure-report && allure report open -o private/test/wdio/allure-report/
 
-(Replace `tmp/allure` above with some temporary directory of your choice.)
+(This takes the report from `private/test/wdio/report` and generates HTML to `private/test/wdio/allure-report`.)
 
 ## Additional URL parameters
 
