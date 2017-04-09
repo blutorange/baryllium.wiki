@@ -41,6 +41,18 @@ Exit from the shell via `exit` and halt the VM with
 
 Grunt now takes care of starting up the VM automatically. Just run the `testIntegration` Grunt task.
 
+## Allure
+
+Allure visualizes our test results and reports. You can use the standalon command line. First install allure globally:
+
+    npm install -g allure-commandline --save-dev
+
+Now you can view the test results:
+
+    mkdir /tmp/allure && allure generate private/test/wdio/report/ /tmp/allure && allure report open
+
+(Replace `tmp/allure` above with some temporary directory of your choice.)
+
 ## Additional URL parameters
 
 - `dbg-db-md` defines the mode to use during setup. By default, a configuration file for `production` mode is created. To force testing, goto `http://192.168.56.101:8066/private/php/setup/setup.php?dbg-db-md=testing`
@@ -49,17 +61,3 @@ Grunt now takes care of starting up the VM automatically. Just run the `testInte
 ## Webdriver IO
 
 Tests are written with [Webdriver IO](http://webdriver.io).
-
-# OUTDATED, NOT USED ANYMORE
-
-These tests use Selenium, a web browser automation tool. Basically, the test starts a server, opens a web browser, navigates to the page and tests it. Hence integration test, as all classes and files are working together for the final web service.
-
-Uses [facebook/webdriver](https://packagist.org/packages/facebook/webdriver), see there for how to get started. You need to download the [selenium-server-standalone-x.x.x.jar](http://selenium-release.storage.googleapis.com/index.html) and run it first before you start the tests with
-
-> java -jar selenium-server-standalone-x.x.x.jar
-
-Also, you need to open the file `baryllium/test/src/integration/AbstractSeleniumTest.php` and edit the `$BASE_URL` and `$SELENIUM_HOST` to match your setup.
-
-Make sure you the server can find the web driver for Chrome. Either set the `webdriver.chrome.driver` system property, or place `chromedriver` in the same directory you are at when you start the server.
-
-You also need to install `php-curl` and `php-zip` for these tests to work.
