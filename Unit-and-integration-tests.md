@@ -34,7 +34,7 @@ Now you can test the VM via
 
     vagrant ssh
 
-The web server is available at [http://192.168.56.101:8066](http://192.168.56.101:8066) (Initial setup at [[http://192.168.56.101:8066/private/php/setup/setup.php](http://192.168.56.101:8066/private/php/setup/setup.php)) from the host machine.
+The web server is available at [http://192.168.56.101:8066](http://192.168.56.101:8066) from the host machine. When installing for the first, go to the initial setup at [http://192.168.56.101:8066/private/php/setup/setup.php](http://192.168.56.101:8066/private/php/setup/setup.php).
  
 Exit from the shell via `exit` and halt the VM with
 
