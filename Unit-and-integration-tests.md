@@ -46,7 +46,13 @@ Exit from the shell via `exit` and halt the VM with
 
 ## Grunt
 
-Grunt now takes care of starting up the VM automatically. Just run the `testIntegration` Grunt task.
+Grunt now takes care of starting up the VM automatically. Just run the `testIntegration` Grunt task. Make sure Grunt is installed globally:
+
+    npm install -g grunt-cli
+
+Now run the integration tests:
+
+    grunt testIntegration
 
 ## Allure
 
