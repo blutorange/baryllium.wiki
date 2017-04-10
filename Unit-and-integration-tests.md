@@ -26,6 +26,13 @@ If you haven't done so yet, initialize the VM by issuing
 
     vagrant up
 
+Windows users, make sure there is an [SSH client](https://git-scm.com/download/win)  on your path. Also you may have to apply this fix:
+
+    vagrant plugin install vagrant-vbguest
+    vagrant up # normal if it shows an error about vboxsf
+    vagrant ssh
+    sudo ln -s /opt/VBoxGuestAdditions-4.3.10/lib/VBoxGuestAdditions /usr/lib/VBoxGuestAdditions
+
 Now you can test the VM via
 
     vagrant ssh
