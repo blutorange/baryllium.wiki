@@ -10,6 +10,34 @@ We use PHP 7.0 for this project for now. When a PHP5 version is needed, there is
 
 You should enable the [intl extension](http://php.net/manual/en/book.intl.php) for locale aware sorting and more.
 
+# Cache
+
+You need to enable some cache, such as APC, APCU, memcache, memcached or Redis.
+
+# First setup
+
+Put all files wherever your server directory is located. Then create an empty file with the name `FIRST_INSTALL` in the that directory.
+
+For this guide, let's assume your server root is `http://example.com` and this project was placed in `http://example.com/baryllium`. 
+
+Open `http://example.com/baryllium` in your browser and you will be redirected to the setup page. In case you are not redirected, navigate to `http://example.com/baryllium/private/php/setup/setup.php`.
+
+Enter the details such as database and mail server settings, then click submit. Now the database is initialized and all necessary tables are created, this may take a while.
+
+Once it finishes, you will get your freshly generated private key for the application. Make sure you keep it somewhere safe. When the application starts, you need to provide this key to unlock it, and is then stored in memory (cache).
+
+To unlock the application, you can:
+- Visit any page and specify the URL parameter `pk`. Note that this requires you to access it locally, ie. `localhost` or `172.0.0.1`. For example, `http://localhost:8022/public/unlock.php?pk=my_private_key`.
+- Via the command line as either a parameter `php public/unlock.php --private_key=my_private_key` or via an environment variable `MOOSE_PK=my_private_key php public/unlock.php`. Note that this would require the cache to be enabled on the command line and in-sync with the server's. Command line authentication is also useful when you want to use the Doctrine CLI tools.
+
+You could also use a keystore and create a bash script such as
+
+```bash
+curl http://127.0.0.1:80/public/unlock.php?pk=`pass Moose/pk`
+```
+
+Next, click the link to set up an account for the administrator. Fill in the details and click submit. Now you can sign in with you new admin accout, use the username `sadmin`.
+
 # PHP docs
 
 This project uses [phpDox](http://phpdox.de/) for generating documentation from the source files. I also tried ApiGen, but it does not seem to support PHP7 return type hints.
