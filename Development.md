@@ -83,7 +83,7 @@ the later, you can enter the SMTP settings.
   * context
 * environments All defined environments, such as for production and testing.
   * default_migration_table
-  * default_database The currently active environment. Should be one of 'production`, `development`, or `testing`.
+  * default_database The currently active environment. Should be one of `production`, `development`, or `testing`.
     * [environment-name] 
       * logfile: Path to the logfile where, well guess, logging messages are written to.
       * mail: How to send mails. Either `php` for PHP's built-in `send` or `smtp` for an external mail server. When you select smtp, the options below.
