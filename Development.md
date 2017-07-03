@@ -58,35 +58,55 @@ Only needed for development. The CSS files are included.
 
 We use the CSS preprocessor LESS for our stylesheets. Follow the [instructions from their page](http://lesscss.org/#using-less) to install LESS. Then open NetBeans and navigate to `Tools->Options->HTML/JS->CSS Preprocessors` and select the path to the LESS compiler.
 
-# Configuring the system
+# Configuration file
 
-First of all, make sure the appropriate driver for the database is installed on your system.
+The configuration file is located at `baryllium/private/config/phinx.yml`. Most of these settings should be self-explanatory, but see below for a description. You can set up three different database configurations, and the option `default_database` controls which is used.
 
-The configuration file is located at `baryllium/private/config/phinx.yml`. These settings should be self-explanatory, so here is just a short description. You can set up three different database configurations, currently the one marked as `default_database` is used.
+Please note that the configuration file is created automatically for you by the setup guide. Soon you will also be able to change these settings as an administrator via the web interface.
 
-Please note that you can change most of these settings during setup and from the administration page.
-
-Mail options:
 * system_mail_address: The mail address (FROM header) used for sending system mails.
-* mail: May be either `php` or `smtp`, for the default PHP mailer or an external SMTP server. When you select the later, you can enter the SMTP settings.
-* smtp: SMTP options
-  * host
-  * port
-  * user
-  * pass
-  * secure: true for SSL, false for TLS
-  * persistent: Whether the connection should be persistent (?)
-  * timeout: Connection timeout in seconds.
-  * bindto: [Used to specify the IP address (either IPv4 or IPv6) and/or the port number that PHP will use to access the network. The syntax is ip:port for IPv4 addresses, and [ip]:port for IPv6 addresses. Setting the IP or the port to 0 will let the system choose the IP and/or port.](http://php.net/manual/en/context.socket.php)
-
-Database options:
-* adapter: The database system or type.
-* host: Where the database is hosted.
-* name: Name of the database to be used. Should be created exclusively for this project, the application may drop all tables during initialisation.
-* user: User for accessing the database.
-* pass: Password for the user.
-* port: Port on which the database server runs.
-* charset: Default charset. Should be `utf8`.
+* is_encrypted: Either `true` or `false`. When `true`, you need to provide a private key, either via this configuration file itself (development only) or via one of the methods described in `Setup and install`.
+* private_key: The master key. Only when in development or testing mode.
+* security
+  * remember_me_timeout: In seconds. When user sessions authenticated via a remember me cookie are timed out.
+  * same_site: For the remember me cookie. Either `lax` or `strict`
+  * http_only: For the remember me cookie. Whether the cookie is not available to JavaScript. Either `true` or `false`
+  * session_secure: For the remember me cookie. Whether the cookie is sent only via HTTPS. Either `true` or `false`
+  * session_timeout: Obsolete.
+the later, you can enter the SMTP settings.
+* paths
+  * doctrine_proxy
+  * public_server
+  * local_server
+  * migrations
+  * seeds
+  * context
+* environments All defined environments, such as for production and testing.
+  * default_migration_table
+  * default_database The currently active environment. Should be one of 'production`, `development`, or `testing`.
+    * [environment-name] 
+      * logfile: Path to the logfile where, well guess, logging messages are written to.
+      * mail: How to send mails. Either `php` for PHP's built-in `send` or `smtp` for an external mail server. When you select smtp, the options below.
+      * smtp: SMTP options. Applies only when `mail` is set to `smtp`.
+        * host SMTP host, eg. `smtp.gmail.com`
+        * port SMTP port, eg. 443.
+        * user Username
+        * pass Password for the username.
+        * secure: true for SSL, false for TLS
+        * persistent: Whether the connection should be persistent (?)
+        * timeout: Connection timeout in seconds.
+        * bindto: [Used to specify the IP address (either IPv4 or IPv6) and/or the port number that PHP will use to access the network. The syntax is ip:port for IPv4 addresses, and [ip]:port for IPv6 addresses. Setting the IP or the port to 0 will let the system choose the IP and/or port.](http://php.net/manual/en/context.socket.php)
+      * database Database options.
+        * adapter: Used by Phinx, such as `mysql`.
+        * driver: Used by Doctrine, such as `pdo_mysql`.
+        * host: Where the database is hosted.
+        * name: Name of the database to be used. Should be created exclusively for this project, the application 
+may drop all tables during initialisation.
+        * user: User for accessing the database.
+        * pass: Password for the user.
+        * port: Port on which the database server runs.
+        * charset: Default charset. Should be `utf8`.
+        * collation Such as `utf8_general_ci`.
 
 # Installing on the web server
 
