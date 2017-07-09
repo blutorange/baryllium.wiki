@@ -14,6 +14,10 @@ You should enable the [intl extension](http://php.net/manual/en/book.intl.php) f
 
 You need to enable some cache, such as APC, APCU, memcache, memcached or Redis.
 
+# Composer
+
+If you clone the git, you need to run `composer --install` before you can start the application. [Get Composer](https://getcomposer.org). If you haven't got npm installed, you will get an error message after it says `Installing NPM dependencies`. You can ignore this error if you're not a developer.
+
 # First setup
 
 Put all files wherever your server directory is located. Then create an empty file with the name `FIRST_INSTALL` in the that directory.
